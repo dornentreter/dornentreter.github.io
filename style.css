@@ -17,7 +17,7 @@
 body {
   background-color: var(--bg);
   color: var(--text);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Cambria, Georgia, "Times New Roman", serif;
   line-height: 1.7;
   padding-bottom: 4rem;
 }
