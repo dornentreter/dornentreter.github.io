@@ -213,11 +213,12 @@ a {
 
 .chapter-preview p:first-of-type::first-letter {
   float: left;
-  font-size: 2.5em;      /* spannt ca. 2–3 Zeilen hoch */
-  line-height: 0.85;     /* richtet die Oberkante sauber an der ersten Zeile aus */
-  padding-right: 0.12em; /* kleiner Luftabstand zum Fließtext */
-  padding-top: 0.04em;   /* bei Cambria ggf. leicht anpassen */
-  color: var(--accent);  /* nutzt deinen Goldton aus :root */
+  font-size: 2.5em;
+  line-height: 0.78;     /* zieht die Unterkante sauber auf die zweite Zeile */
+  padding-right: 0.1em;  /* etwas Abstand zum restlichen Text */
+  margin-top: 0.08em;    /* senkt das E leicht ab, falls es oben zu hoch steht */
+  margin-bottom: -0.05em;/* verhindert, dass die 3. Zeile nach unten weggedrückt wird */
+  color: var(--accent);
 }
 
 .chapter-preview p {
