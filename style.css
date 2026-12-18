@@ -178,6 +178,46 @@ a {
   text-align: center;
 }
 
+.sneak-peek {
+  margin: 1.5rem 0;
+}
+
+.sneak-peek summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+}
+
+.sneak-peek summary::-webkit-details-marker {
+  display: none;
+}
+
+.chapter-preview {
+  margin-top: 1.2rem;
+  padding: 1.5rem;
+  background-color: rgba(0, 0, 0, 0.03);
+  border-left: 3px solid currentColor;
+  border-radius: 4px;
+  line-height: 1.7;
+  max-height: 500px;       /* macht den Text scrollbar, damit die Seite nicht ewig lang wird */
+  overflow-y: auto;
+}
+
+.chapter-preview h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.chapter-preview p {
+  margin-bottom: 1rem;
+}
+
+.chapter-preview p:last-child {
+  margin-bottom: 0;
+}
+
+
+
 .impressum {
   margin-top: 0.75rem;
 }
