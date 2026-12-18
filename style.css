@@ -210,6 +210,16 @@ a {
 .chapter-preview p:first-of-type {
   text-indent: 0;
 }
+
+.chapter-preview p:first-of-type::first-letter {
+  float: left;
+  font-size: 2.5em;      /* spannt ca. 2–3 Zeilen hoch */
+  line-height: 0.85;     /* richtet die Oberkante sauber an der ersten Zeile aus */
+  padding-right: 0.12em; /* kleiner Luftabstand zum Fließtext */
+  padding-top: 0.04em;   /* bei Cambria ggf. leicht anpassen */
+  color: var(--accent);  /* nutzt deinen Goldton aus :root */
+}
+
 .chapter-preview p {
   margin: 0;                 /* entfernt alle Abstände zwischen den Absätzen */
   text-indent: 1.5em;        /* typischer Buchsatz-Einzug ab dem 2. Absatz */
