@@ -207,7 +207,9 @@ a {
   margin-top: 0;
   margin-bottom: 1rem;
 }
-
+.chapter-preview p:first-of-type {
+  text-indent: 0;
+}
 .chapter-preview p {
   margin: 0;                 /* entfernt alle Abstände zwischen den Absätzen */
   text-indent: 1.5em;        /* typischer Buchsatz-Einzug ab dem 2. Absatz */
