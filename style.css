@@ -216,7 +216,7 @@ a {
   font-size: 2.5em;
   line-height: 0.78;     /* zieht die Unterkante sauber auf die zweite Zeile */
   padding-right: 0.1em;  /* etwas Abstand zum restlichen Text */
-  margin-top: 0.08em;    /* senkt das E leicht ab, falls es oben zu hoch steht */
+  margin-top: 0.12em;    /* senkt das E leicht ab, falls es oben zu hoch steht */
   margin-bottom: -0.05em;/* verhindert, dass die 3. Zeile nach unten weggedrückt wird */
   color: var(--accent);
 }
