@@ -223,7 +223,7 @@ a {
 
 .chapter-preview p {
   margin: 0;                 /* entfernt alle Abstände zwischen den Absätzen */
-  text-indent: 1.5em;        /* typischer Buchsatz-Einzug ab dem 2. Absatz */
+  text-indent: 1em;        /* typischer Buchsatz-Einzug ab dem 2. Absatz */
 }
 
 /* Ersten Absatz direkt nach der Überschrift nicht einrücken */
